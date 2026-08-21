@@ -128,6 +128,20 @@ Do not gut good prose chasing a checklist:
 - Quoted material, titles, proper names, and regulatory label language are
   untouchable even when they contain watched words.
 - Dry writing without the specific tells is just dry writing.
+- **A non-native English speaker's writing is not AI writing.** This is the
+  misjudgement that gets made most, and it is well measured: Liang et al. (2023,
+  *Patterns*) found GPT detectors flagged more than half of TOEFL essays by
+  non-native writers as AI-generated, and almost none of the native-writer
+  controls. The same surface features drive both readings — even register,
+  careful construction, narrow idiom. Never treat them as evidence.
+- **Never run, cite, or rely on an AI detector**, and never let output from one
+  justify an edit. They are wrong in both directions, their errors fall hardest
+  on ESL and neurodivergent writers, and adjudicating a text's origin is not
+  this skill's job. Improving the prose is.
+- **An author's own tics are not tells.** Someone who always opens on a
+  subordinate clause, leans on one favourite word, or writes 400-word paragraphs
+  has a habit. Scrubbing it yields a cleaner document and a worse one — the AI
+  failure mode, applied by hand.
 
 Look for **clusters**. One tell means nothing. Four in a paragraph is a confession.
 
@@ -179,12 +193,57 @@ order), then audit one dimension at a time. Aspect-by-aspect checking covered
 - **Variety of contexts.** More distinct settings and examples, not one extended
   metaphor.
 - **Quoted voice.** More dialogue and direct quotation than narration about it.
+- **Uneven quality.** Human drafts are lumpy. A paragraph that earns its place
+  sits beside one the writer never went back to; a sharp line follows a flat
+  one; sections run long or short because attention did. AI text holds one
+  competence level from the first line to the last. Editor Mary Kole, describing
+  two undisclosed AI-assisted novels she had accepted, found them "clean, free
+  of grammatical errors, and smooth and easy to read. They are also soulless" —
+  what gave them away was the absence of any weak patch, not the presence of a
+  bad one. → Do not level a draft while editing it. Leave the parts that already
+  work alone, and resist bringing every sentence to the same finish. Uniform
+  polish is a tell in its own right.
 
 **The anti-checklist warning.** The five AI models studied form one tight
 cluster; human writing is dispersed. 24.7% of human stories land in the rarest
 10% of the corpus, versus 7.1% of AI ones. Mechanically applying the human
 markers just builds a new cluster. The goal is a deliberate, varied choice, not
 a different uniform. **Rarity is the signal.**
+
+---
+
+## When there is nothing to humanize
+
+Sometimes a draft has no view in it. Not a view badly expressed — absent. Every
+claim is one anybody in the category could make, nothing in it costs the writer
+anything, and each specific is a placeholder. Styling that text does not produce
+human writing. It produces the same emptiness with better rhythm.
+
+Mary Kole hit this editing two AI-assisted novels she had not been told about,
+and named the consequence exactly: she stopped editing and began making hundreds
+of creative decisions that belonged to the author, rebuilding interiority and
+emotional arc herself. She was authoring, at an editor's rate, and did not
+realise it until she was well into the work.
+
+**The rule: humanizing is editing, and editing cannot supply substance the
+source does not have.** The moment a rewrite needs you to invent why the author
+cares, a specific they never gave, or a position they never took, stop. That is
+not a styling decision, it is authorship — and in healthcare it is also the
+exact mechanism by which a fabricated claim enters a document everyone
+downstream will read as reviewed.
+
+What to do instead, in order:
+
+1. Deliver the honest version: plain, correct, and usually far shorter than the
+   draft. Length was doing the work that substance should have done.
+2. Mark every gap as `[NEEDS: …]`. A draft that comes back mostly `[NEEDS: …]`
+   is the finding, not a failure of the pass.
+3. Say it plainly in the summary — this draft has no position of its own, and
+   here is what only the author can supply.
+
+Never close the gap by inventing. A voiceless draft returned as a voiceless
+draft with its gaps marked is a useful deliverable. A voiceless draft returned
+with a manufactured voice is a liability that reads well.
 
 ---
 
@@ -279,13 +338,16 @@ including the em dash rule. Matching the author beats scrubbing the tell.
 
 ## Attribution
 
-Method and pattern set rebuilt from three public sources; see `ATTRIBUTION.md`
+Method and pattern set rebuilt from four public sources; see `ATTRIBUTION.md`
 for full credit and licenses.
 
 - Wikipedia, "Signs of AI writing" (WikiProject AI Cleanup), CC BY-SA
 - `blader/humanizer`, MIT
 - Russell, Rajendhran, Pham, Iyyer, Wieting, "StoryScope: Investigating
   idiosyncrasies in AI fiction", arXiv:2604.03136
+- Mary Kole, "After editing two AI-assisted manuscripts, I rewrote my client
+  agreement", janefriedman.com — source of the uneven-quality tell and the
+  stop rule. Her contract remedies are NOT adopted here; see `ATTRIBUTION.md`.
 
 The behavioral health and SUD calibration, the person-first language standard,
 the Pass 0 fact lock, and the Part 2 / EKRA / outcome-claim rails are original

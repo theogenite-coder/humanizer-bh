@@ -1,6 +1,6 @@
 # Attribution
 
-This skill was rebuilt from three public sources after a security audit of each.
+This skill was rebuilt from four public sources after a security audit of each.
 It is not a fork or a copy; the pattern set and findings were re-derived and
 rewritten, and the healthcare layer is original.
 
@@ -27,6 +27,27 @@ detection numbers, the model fingerprints, and the rarity argument.
 **`NulightJens/humanizer-stack`**
 https://github.com/NulightJens/humanizer-stack — the two-pass framing (surface
 plus structural) and the content translation of the StoryScope feature table.
+**Mary Kole, "After editing two AI-assisted manuscripts, I rewrote my client
+agreement"**
+https://janefriedman.com/after-editing-two-ai-assisted-manuscripts-i-rewrote-my-client-agreement/
+A practising developmental editor's account of two AI-assisted novels she
+accepted without disclosure. Contributed two things: the **uneven-quality
+tell** (her "clean … smooth … also soulless" — uniform competence across a long
+document is itself the signal) and the **stop rule** (she found herself making
+"hundreds of creative decisions" that were the author's, which is authorship,
+not editing).
+
+NOT ADOPTED, deliberately. The article's other half is a set of contract
+remedies — a 50% surcharge on disclosed AI use, a clause permitting AI-detector
+testing, and termination rights on undisclosed AI content. This skill takes
+none of them, and takes the opposite position on detectors (see the
+false-positive list in PASS 1). Two reasons. First, a surcharge triggered by
+disclosure prices honesty and rewards concealment, which defeats the disclosure
+it is meant to secure. Second, the article never establishes how the AI use was
+identified — it says the client "didn't disclose" and that the prose read as
+soulless, with no account of confrontation or admission — so the causal claim
+rests on the same inference the detector clause concedes is unreliable. The
+craft observations survive that gap. The contractual machinery does not.
 
 ## Original to this build
 
